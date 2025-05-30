@@ -1,0 +1,13 @@
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\bin\Debug\Hasta_Takip_Sistemi.exe.config
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\bin\Debug\Hasta_Takip_Sistemi.exe
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\bin\Debug\Hasta_Takip_Sistemi.pdb
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.csproj.AssemblyReference.cache
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.Form1.resources
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.Properties.Resources.resources
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.csproj.GenerateResource.cache
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.exe
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.pdb
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.KayıtFormu.resources
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.AnaSayfaFormu.resources
+C:\Users\naife\OneDrive\Masaüstü\Hastane Yonetim\Hasta_Takip_Sistemi\Hasta_Takip_Sistemi\obj\Debug\Hasta_Takip_Sistemi.IstatistikFormu.resources

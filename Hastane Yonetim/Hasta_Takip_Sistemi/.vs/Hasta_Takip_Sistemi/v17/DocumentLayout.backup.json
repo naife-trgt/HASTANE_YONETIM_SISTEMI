@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|c:\\users\\naife\\onedrive\\masa\u00FCst\u00FC\\hastane yonetim\\hasta_takip_sistemi\\hasta_takip_sistemi\\istatistikformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|solutionrelative:hasta_takip_sistemi\\istatistikformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|c:\\users\\naife\\onedrive\\masa\u00FCst\u00FC\\hastane yonetim\\hasta_takip_sistemi\\hasta_takip_sistemi\\anasayfaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|solutionrelative:hasta_takip_sistemi\\anasayfaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|c:\\users\\naife\\onedrive\\masa\u00FCst\u00FC\\hastane yonetim\\hasta_takip_sistemi\\hasta_takip_sistemi\\istatistikformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|solutionrelative:hasta_takip_sistemi\\istatistikformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\hasta_takip_sistemi\\anasayfaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631CD34F-17AF-4413-91F7-2B12131A04F8}|Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi.csproj|solutionrelative:hasta_takip_sistemi\\anasayfaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IstatistikFormu.cs",
+              "DocumentMoniker": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\IstatistikFormu.cs",
+              "RelativeDocumentMoniker": "Hasta_Takip_Sistemi\\IstatistikFormu.cs",
+              "ToolTip": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\IstatistikFormu.cs*",
+              "RelativeToolTip": "Hasta_Takip_Sistemi\\IstatistikFormu.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T23:32:18.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IstatistikFormu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\IstatistikFormu.cs",
+              "RelativeDocumentMoniker": "Hasta_Takip_Sistemi\\IstatistikFormu.cs",
+              "ToolTip": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\IstatistikFormu.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "Hasta_Takip_Sistemi\\IstatistikFormu.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T23:16:42.626Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnaSayfaFormu.cs",
+              "DocumentMoniker": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "RelativeDocumentMoniker": "Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "ToolTip": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "RelativeToolTip": "Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAgwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T15:18:08.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnaSayfaFormu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "RelativeDocumentMoniker": "Hasta_Takip_Sistemi\\AnaSayfaFormu.cs",
+              "ToolTip": "C:\\Users\\naife\\OneDrive\\Masa\u00FCst\u00FC\\Hastane Yonetim\\Hasta_Takip_Sistemi\\Hasta_Takip_Sistemi\\AnaSayfaFormu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Hasta_Takip_Sistemi\\AnaSayfaFormu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T13:41:54.809Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
