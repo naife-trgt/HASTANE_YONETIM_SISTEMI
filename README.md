@@ -57,14 +57,15 @@ Main form files include:
 5. Update the connection string in `frmSqlBaglanti.cs` to match your SQL Server instance and database.
 6. Build and run the project from Visual Studio.
 
-> **Database note:** The repository currently documents the application code, but a complete database creation script and stored-procedure definitions have not been verified. The application will not run correctly until the matching database objects are available.
+> **Database limitation:** A database creation script and the stored-procedure definitions were not found in the repository during this review. You must supply the matching database objects separately; the README does not invent a schema or SQL commands that have not been verified.
 
 ## Security Notes
 
-- Do not commit real credentials or personal data to the repository.
-- Review the registration and sign-in stored procedures to confirm that passwords are stored and verified using a secure password-hashing approach.
-- The connection string currently contains a machine-specific SQL Server instance name; replace it with your own local configuration before running the project.
+- The current C# registration and sign-in forms pass the password textbox value directly to the `kayitOl` and `girisYap` stored procedures. The stored-procedure definitions are not available here, so password hashing and secure storage cannot be confirmed.
+- Before using this application with real accounts, update the database logic to store passwords using a modern salted password-hashing algorithm and verify them securely. Never store plaintext passwords.
+- Do not commit real credentials, patient records, or other personal data to the repository.
+- `frmSqlBaglanti.cs` currently contains a machine-specific SQL Server instance name. Replace it with your own local configuration; avoid committing production credentials.
 
 ## Project Status
 
-This is an academic desktop application project. The README describes the behavior visible in the current source code; database setup and end-to-end execution should be verified in the target environment.
+This is an academic desktop application project. The README describes behavior visible in the current source code. Database setup, password handling, and end-to-end execution still need verification in the target environment.
